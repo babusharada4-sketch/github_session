@@ -5,4 +5,4 @@ def test_add():
     assert add(8, 3) == 5
 
 def test_subtract():
-    assert subtract(5, 3) == 33
+    assert subtract(5, 3) == 32
